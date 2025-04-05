@@ -8,5 +8,10 @@ dmenu is an efficient dynamic menu for X.
 
 ## Config
 - 0xEE alpha transparency  
-- 24 extra horizonal lines
+- 24 extra vertical lines
 - 4 pixel border width
+- The colors have been changed for a black and white palette
+- border increased to 4px
+
+## Requirements
+- GohuFont Nerd Font
