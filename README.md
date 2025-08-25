@@ -1,4 +1,4 @@
-# Leliel's dmenu fork
+# sam9's dmenu fork
 dmenu is an efficient dynamic menu for X.
 
 ## Patches
